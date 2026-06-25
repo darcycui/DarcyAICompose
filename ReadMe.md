@@ -1,5 +1,6 @@
 ## 是什么
-99% 的页面代码都用AI + Figma设计图 + FigmaMCP 生成的Android Compose项目
+- 一个Android Compose项目
+- **99%** 的页面代码都用 AI + FigmaMCP 根据Figma设计图生成
 
 ## 如何使用
 直接运行到手机即可

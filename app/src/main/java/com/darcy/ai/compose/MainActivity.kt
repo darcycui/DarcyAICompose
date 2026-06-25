@@ -26,6 +26,7 @@ class MainActivity : ComponentActivity() {
                         name = "Android",
                         modifier = Modifier.padding(innerPadding)
                     )
+//                    HomeScreen()
                     HomeScreen()
                 }
             }
